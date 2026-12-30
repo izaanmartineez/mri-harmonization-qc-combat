@@ -1,0 +1,8 @@
+pyproject.toml
+src/mri_harmonization_qc_combat.egg-info/PKG-INFO
+src/mri_harmonization_qc_combat.egg-info/SOURCES.txt
+src/mri_harmonization_qc_combat.egg-info/dependency_links.txt
+src/mri_harmonization_qc_combat.egg-info/requires.txt
+src/mri_harmonization_qc_combat.egg-info/top_level.txt
+src/mri_qc_combat/__init__.py
+src/mri_qc_combat/qc.py

@@ -1,0 +1,12 @@
+Metadata-Version: 2.4
+Name: mri-harmonization-qc-combat
+Version: 0.1.0
+Summary: Pre-harmonization MRI QC and batch-effect auditing for biomarker pipelines
+Requires-Python: >=3.10
+Requires-Dist: numpy>=1.26
+Requires-Dist: pandas>=2.1
+Requires-Dist: scikit-learn>=1.4
+Requires-Dist: scipy>=1.12
+Provides-Extra: dev
+Requires-Dist: pytest>=8.0; extra == "dev"
+Requires-Dist: ruff>=0.4; extra == "dev"
